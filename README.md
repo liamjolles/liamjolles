@@ -2,7 +2,6 @@
 
 <p align="center">
   <b>Computer Science & Economics @ University of Missouri</b><br/>
-  I build software and AI-driven workflows that turn messy data into clear decisions.
 </p>
 
 <p align="center">
